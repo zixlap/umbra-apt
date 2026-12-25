@@ -1,0 +1,36 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Date: Fri, 25 Dec 2026 00:19:23 +0000
+Description: Actualizaciones de UMBRA OS
+Label: UMBRA
+Origin: UMBRA
+Suite: estable
+MD5Sum:
+ caa70c22f0c349bd9ec23e88c0d045db              724 Packages
+ 0a6d8571ed0ea8583cf32e55719511ac              531 Packages.gz
+SHA1:
+ 106c3b8839a4b071d4697a70b2ba0d8a23145ef4              724 Packages
+ c366d973cd8d6e71c6c19f18067b412710b0e58d              531 Packages.gz
+SHA256:
+ efc08a4ed3e35eb3a05de9aa0313a264745b36dd4880fc01ec79345ca97226dc              724 Packages
+ 507e8544aaac8f83244866ac39b7a05aaaaa453442cfff077d7c4caacad9b292              531 Packages.gz
+SHA512:
+ 67a5b06c547b4c99b44cd537c3788e0571bf807d6a2e7296ec6464e3dd7c492750048efb62f04f1bdf4ca9a36f800d8ad808427a4adfac9a3d254221b16d06d6              724 Packages
+ 7715388393fe28afd2be7a4792b01054958475b47875fe91632ff5289ed6e0eb4971da9c97ee08f7b1590b8404eea6fba00c08704810e26d3ecdfed18c9e4099              531 Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE137Q1h3M4uatKza57p9wggf1+sYFAmsttosACgkQ7p9wggf1
++sbKGg//VHE8/YQvKiRD0WFsvFSEK3SG1FxewEn46o6LIF4rENiHdjkwNWekyEEf
+1hQP1iRyGxWe39JhCOtbX2nCMDMBZRtuTRD4mpt/y3p8uJ1hk4sI397z9l3qfsd7
+ifyrCzZBg1UtpkYHJvhJAY7tgRjMVNT44NqGzQSqnaucyP2laL35iHw4cNeWnWl7
+fMkpmrGelat7ypuZTti9osrcmyLPcM1iotaGGwL0+h4qGCEFz/gOuDM5Y2yPe4UH
+jGWgcX+4+EQKYjRCpgsk3yUh4iQl8ZZcZIkLWK42W/gTv8sriG4hi0OjNCKniKVg
+kAkt0smfAlYySg8NHvTaPEw620BDu/PEDkF4pSysBZXAj7pHA1cws0kliKQFBFKq
+N/0ySFeReKHP+IN/wWwwwzdok6orAFNNxPYA8yLDw9s2yYiIxH2G89C4YPjcqQw9
+xysUmFVaH0Rtcgq/c5GtmTdq7yex3cJ0Q8Xe8E56eUlBBwPJx68+VfxSfXOqebe4
+3S8upn+vmgbzync6BurAu/te2W2oSnQmYJ4E8Wco6WFEHNRS++qivCjoB8rRE///
+aYSp7I5r0J7a7GvVlKxFy8kFMKZUW393PWyW35/ueR7IyR4Z0PseRkyCNE47KtEZ
+YsnyDXmrE5i4U04E+jMaSVwEH93Bb1CTnzPngpeV0qZe0/20nXU=
+=yDq8
+-----END PGP SIGNATURE-----
