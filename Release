@@ -1,17 +1,17 @@
-Date: Fri, 25 Dec 2026 00:19:23 +0000
+Date: Sat, 26 Dec 2026 11:49:51 +0000
 Description: Actualizaciones de UMBRA OS
 Label: UMBRA
 Origin: UMBRA
 Suite: estable
 MD5Sum:
- caa70c22f0c349bd9ec23e88c0d045db              724 Packages
- 0a6d8571ed0ea8583cf32e55719511ac              531 Packages.gz
+ 8b51994b5280d705d5f6f49469b7962f              737 Packages
+ 8e1f1a71619b66873be9e31a9e27eee1              540 Packages.gz
 SHA1:
- 106c3b8839a4b071d4697a70b2ba0d8a23145ef4              724 Packages
- c366d973cd8d6e71c6c19f18067b412710b0e58d              531 Packages.gz
+ 82317b517971c47b4efcea2682aa15c2cd771d4b              737 Packages
+ 0f9349ac63a7524d720e24f591c3bf95265e1341              540 Packages.gz
 SHA256:
- efc08a4ed3e35eb3a05de9aa0313a264745b36dd4880fc01ec79345ca97226dc              724 Packages
- 507e8544aaac8f83244866ac39b7a05aaaaa453442cfff077d7c4caacad9b292              531 Packages.gz
+ 50b293f368b726dd5953819c4b14b842afc5b5932b1c762986725bcce9bf4be2              737 Packages
+ 42ab0df8512c115e152c69c0a2c5d36fd9cb02cc71eb0e63d2e26a6a5855c521              540 Packages.gz
 SHA512:
- 67a5b06c547b4c99b44cd537c3788e0571bf807d6a2e7296ec6464e3dd7c492750048efb62f04f1bdf4ca9a36f800d8ad808427a4adfac9a3d254221b16d06d6              724 Packages
- 7715388393fe28afd2be7a4792b01054958475b47875fe91632ff5289ed6e0eb4971da9c97ee08f7b1590b8404eea6fba00c08704810e26d3ecdfed18c9e4099              531 Packages.gz
+ 12caedc360415c2dc74d8078a01ae2d07e412f09ec8e50fa7eeaa5f11c99ed1a7f1c084cba259385bf77881cb17e18e9634cf46b9e578c431675dfdc088171c8              737 Packages
+ cc7053cf4eeac357bae9c345c622c111e1d6d4182b0a58763be7a379dc018fd1640c74b3391829e78f10d30d1894a26f0f01899efdce7e53c7ec98926ebae8e3              540 Packages.gz

@@ -1,36 +1,36 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Date: Fri, 25 Dec 2026 00:19:23 +0000
+Date: Sat, 26 Dec 2026 11:49:51 +0000
 Description: Actualizaciones de UMBRA OS
 Label: UMBRA
 Origin: UMBRA
 Suite: estable
 MD5Sum:
- caa70c22f0c349bd9ec23e88c0d045db              724 Packages
- 0a6d8571ed0ea8583cf32e55719511ac              531 Packages.gz
+ 8b51994b5280d705d5f6f49469b7962f              737 Packages
+ 8e1f1a71619b66873be9e31a9e27eee1              540 Packages.gz
 SHA1:
- 106c3b8839a4b071d4697a70b2ba0d8a23145ef4              724 Packages
- c366d973cd8d6e71c6c19f18067b412710b0e58d              531 Packages.gz
+ 82317b517971c47b4efcea2682aa15c2cd771d4b              737 Packages
+ 0f9349ac63a7524d720e24f591c3bf95265e1341              540 Packages.gz
 SHA256:
- efc08a4ed3e35eb3a05de9aa0313a264745b36dd4880fc01ec79345ca97226dc              724 Packages
- 507e8544aaac8f83244866ac39b7a05aaaaa453442cfff077d7c4caacad9b292              531 Packages.gz
+ 50b293f368b726dd5953819c4b14b842afc5b5932b1c762986725bcce9bf4be2              737 Packages
+ 42ab0df8512c115e152c69c0a2c5d36fd9cb02cc71eb0e63d2e26a6a5855c521              540 Packages.gz
 SHA512:
- 67a5b06c547b4c99b44cd537c3788e0571bf807d6a2e7296ec6464e3dd7c492750048efb62f04f1bdf4ca9a36f800d8ad808427a4adfac9a3d254221b16d06d6              724 Packages
- 7715388393fe28afd2be7a4792b01054958475b47875fe91632ff5289ed6e0eb4971da9c97ee08f7b1590b8404eea6fba00c08704810e26d3ecdfed18c9e4099              531 Packages.gz
+ 12caedc360415c2dc74d8078a01ae2d07e412f09ec8e50fa7eeaa5f11c99ed1a7f1c084cba259385bf77881cb17e18e9634cf46b9e578c431675dfdc088171c8              737 Packages
+ cc7053cf4eeac357bae9c345c622c111e1d6d4182b0a58763be7a379dc018fd1640c74b3391829e78f10d30d1894a26f0f01899efdce7e53c7ec98926ebae8e3              540 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE137Q1h3M4uatKza57p9wggf1+sYFAmsttosACgkQ7p9wggf1
-+sbKGg//VHE8/YQvKiRD0WFsvFSEK3SG1FxewEn46o6LIF4rENiHdjkwNWekyEEf
-1hQP1iRyGxWe39JhCOtbX2nCMDMBZRtuTRD4mpt/y3p8uJ1hk4sI397z9l3qfsd7
-ifyrCzZBg1UtpkYHJvhJAY7tgRjMVNT44NqGzQSqnaucyP2laL35iHw4cNeWnWl7
-fMkpmrGelat7ypuZTti9osrcmyLPcM1iotaGGwL0+h4qGCEFz/gOuDM5Y2yPe4UH
-jGWgcX+4+EQKYjRCpgsk3yUh4iQl8ZZcZIkLWK42W/gTv8sriG4hi0OjNCKniKVg
-kAkt0smfAlYySg8NHvTaPEw620BDu/PEDkF4pSysBZXAj7pHA1cws0kliKQFBFKq
-N/0ySFeReKHP+IN/wWwwwzdok6orAFNNxPYA8yLDw9s2yYiIxH2G89C4YPjcqQw9
-xysUmFVaH0Rtcgq/c5GtmTdq7yex3cJ0Q8Xe8E56eUlBBwPJx68+VfxSfXOqebe4
-3S8upn+vmgbzync6BurAu/te2W2oSnQmYJ4E8Wco6WFEHNRS++qivCjoB8rRE///
-aYSp7I5r0J7a7GvVlKxFy8kFMKZUW393PWyW35/ueR7IyR4Z0PseRkyCNE47KtEZ
-YsnyDXmrE5i4U04E+jMaSVwEH93Bb1CTnzPngpeV0qZe0/20nXU=
-=yDq8
+iQIzBAEBCgAdFiEE137Q1h3M4uatKza57p9wggf1+sYFAmsvqd8ACgkQ7p9wggf1
++sa/WQ/8DVFYQZf2XfksyBylEcpvD307oyDH7SazNAUtpvTt835Md3Owm8+J2YOp
+vypQidrYfJJZhnFJ7hvg/8K73ZFpBYXOUmN7cjrWLSE66tiC17xj3N/9t7oJZ7/L
+yHIp8/3e/e2rguukcEYc+8GOyO84jtInP8F+6OeghemZaVyKsyzpsYsOGMWYX0hf
+FbjNg9onrmxdm//CQDUwxn3G/CtG+7BhQgAIlnkNQzzTIDc75/hdAtzAT/YE3Htj
+cSZWEGuGIFbz1r/oNEHiiDQ9Ct1dwrqnSdUrB/I5OAErC/HkJnpSkuItf6kfmLms
+goiF6rV9pjKMZUwdg2PDUEcwb5IH3Av0Hx5lMVo+J/RKCYMUu8sOYJ9hOfQl9Q/2
+sI3rGnRQdDfNYYFW/yJlEep2lCVq0UH0dWqDVrXCcjLP2+S3nyZ5Xf+OkTG14u/3
+WJIxe/S62D1kDym2RbSVduFLQf1YprsYzMCRoB4y7zeNp7vtyH8Ifh3MtHUnvKoL
+tS9cmqybSwTN8Y1wcAHgdCdKuIawMAy2ZgYDmumfJMI/0FTmjdvnHKDs3R74+sF4
+cjmOx4XVpNtFNoj6nIu+OdsWSA6XUdxWb6fcKuhOuWFe4/6+jhHS5G6Zzseh1ZJU
+hkyVMga2mJXwgmdLAx8SyRq0E3bW78YnQ1TLqpBZ12cB4XTngFA=
+=kIs3
 -----END PGP SIGNATURE-----
