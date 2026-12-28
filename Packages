@@ -1,17 +1,17 @@
 Package: umbra-sistema
 Architecture: all
-Version: 1.1
+Version: 1.1.1
 Priority: optional
 Protected: yes
 Section: misc
 Maintainer: ZIXLAP <zixlap@users.noreply.github.com>
 Depends: network-manager, python3-gi, gir1.2-gtk-3.0, systemd-timesyncd | time-daemon
-Filename: ./umbra-sistema_1.1_all.deb
-Size: 3077608
-MD5sum: 938d58c1fb30decb752e1278d47902cf
-SHA1: f52917805dff72fc7aed1ec9c4f494e3d6d559a6
-SHA256: bcd14e09d3bafb503ec689fbf36bc1ec068611d6945ba31bf0b35a9d0ca4f692
-SHA512: 286a0ae31160c02722890a3d4e27678d4102ffc9c6a65e5432efc3045a4dbf409a8f6a0a2531597bbaca09012f6edb9f962c0e76fee8bea080994d365f02bbb3
+Filename: ./umbra-sistema_1.1.1_all.deb
+Size: 3081732
+MD5sum: 411d5c690fa426d9e3283db7cf5ace6b
+SHA1: a2faedc3b2e968b47dddaab3146d2a5dd9c9300e
+SHA256: 78f2616492cd551050be3cac3c5ca11a12ee2fa852a3beae8a480e32a05c5397
+SHA512: d558cff4e1d6b9b35b800524c4ab7b591df3a2b7f368f19b9fb2ae0c8c3bc387088a319ed644f9ffa55e72781742e43ebcfebc66a51c9512872fd5f0b99a0f25
 Homepage: https://umbraos.netlify.app
 Description: Sistema UMBRA OS
  Programas, temas, logo y fondos de UMBRA OS, y su canal de actualizaciones.
