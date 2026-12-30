@@ -1,0 +1,17 @@
+Date: Wed, 30 Dec 2026 00:35:15 +0000
+Description: Actualizaciones de UMBRA OS
+Label: UMBRA
+Origin: UMBRA
+Suite: estable
+MD5Sum:
+ 5c8b194f80ee937a7534122f31696247              757 Packages
+ 7cbd76d029cfbf4b0fe51aa08b9d6678              553 Packages.gz
+SHA1:
+ 6f697db1ac2edf8eb6a930d67dee8cb31d1be735              757 Packages
+ 83df0a9aa4c00aa18db1b562da1b0882994400fa              553 Packages.gz
+SHA256:
+ 6c909ff3a23c613bf3ab516fdcfbb4d42a54c092789b247e6fb5726f482f729a              757 Packages
+ 5eab30cfdf79646f7318a01f847ecc0455ced03410459445b0fde96604be3c06              553 Packages.gz
+SHA512:
+ d7c4265e0ab5f2129dbba40d2645898906f60a9c9141044c7b2eb39d80017a304bc0513b00fd937230386644637dbefda13ffdf6ea36ea18e6b7bd63b82fb865              757 Packages
+ 7d2707c3b025f752210a1c535e6a5778be67d727f2a8a2b42b2eb3808cac9482161bb79505b25ecda36ff48264dcc2ba8dbc03aa771a3fdbeed79b5f632a5889              553 Packages.gz
