@@ -1,36 +1,36 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-Date: Mon, 28 Dec 2026 19:16:00 +0000
+Date: Wed, 30 Dec 2026 00:35:15 +0000
 Description: Actualizaciones de UMBRA OS
 Label: UMBRA
 Origin: UMBRA
 Suite: estable
 MD5Sum:
- 17b13d8e8841a5a6c73a84416b2f0183              741 Packages
- 4f600e40cddba2f9d81d837773d4ff30              539 Packages.gz
+ 5c8b194f80ee937a7534122f31696247              757 Packages
+ 7cbd76d029cfbf4b0fe51aa08b9d6678              553 Packages.gz
 SHA1:
- 7eb571001201f250d4b5f8cea840ed514175ef8e              741 Packages
- 1c8bc18ccf5ed389b85bf2cbfdd051c61a0dff4d              539 Packages.gz
+ 6f697db1ac2edf8eb6a930d67dee8cb31d1be735              757 Packages
+ 83df0a9aa4c00aa18db1b562da1b0882994400fa              553 Packages.gz
 SHA256:
- f79c220e55ead135de5a008915df5ac6431273c8322f31d9cb8b27203fba6e77              741 Packages
- dae4cd544add7820a0670fff5df14212af78e66b0a32a67ee7960298d8fab5d8              539 Packages.gz
+ 6c909ff3a23c613bf3ab516fdcfbb4d42a54c092789b247e6fb5726f482f729a              757 Packages
+ 5eab30cfdf79646f7318a01f847ecc0455ced03410459445b0fde96604be3c06              553 Packages.gz
 SHA512:
- c1f4cca4d11b8cecc3411777bf56f994babb3dca0408dcb65f97df85e0972e74988f8bdb8eb57ac61b34846abdb80d84e8e06dc8d9d52644397020b73be302c6              741 Packages
- fda7bcabd1aee250d074e8471f72cd0c81a9db90567312816eadb36612fb25ecbb5da6ef72a586800381e94f5c09e0df2f2b133cea40572ed28f253ac8e60b4f              539 Packages.gz
+ d7c4265e0ab5f2129dbba40d2645898906f60a9c9141044c7b2eb39d80017a304bc0513b00fd937230386644637dbefda13ffdf6ea36ea18e6b7bd63b82fb865              757 Packages
+ 7d2707c3b025f752210a1c535e6a5778be67d727f2a8a2b42b2eb3808cac9482161bb79505b25ecda36ff48264dcc2ba8dbc03aa771a3fdbeed79b5f632a5889              553 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE137Q1h3M4uatKza57p9wggf1+sYFAmsytXAACgkQ7p9wggf1
-+sZdjA//Z2dyZk1EaskYsbKC2mNWrhHEw3Xl0wvqNVSgtW4NgMg7/3y1ePmOO5Xj
-E1pU8/EmEEV2XBxMsn3FyW80q9JygiXm+LNTKZiP3wWLRzP+KpRNLkeNtBw6IGuE
-WlPOB1r4CR1G4bjC+3gMy/bPEk6FoGnuP0YykmR7s1ijfOaCvaWBIClb97NXtqGT
-DOlK59cvTBiMGjYYwCo4dYZ4rjLIIG4pz2xqE8GJf67wTjcOJ3nuSNOLsixQqkmN
-rCCoyGP9IAW7AKAa7AJkJPjsoJtgbhJ/ZhnqW1azL0Rs7xb8NRXw+CrQJPBYwviT
-N9T0S4o61C9QiDdbnU4EnEfuvu1jjao5YUqUwi0Pqf0vy2j+TreaeW4u7qplWXrJ
-8uWFsYpy1IOLhgEMA1Y3A1yjDlSPJjyUbD4QVTa2vF3XRztubEwAXneVmeMAe4Rw
-KL3BxGuOpSSTVBQVsZgpRADujgtYmNO9E7fd6FEfdX1syW/jmY5ilseRHxZzOjo9
-C0ukvpol4ZRf2ySlbEjBAmCnd4mMDFTZNvH3KA/p3JjdHYhk1/Nqt+nUm55T3DuW
-LsmocLdNK6CIn8LMc4t8+XXpRkILEA6E0FF11kqcoQMgmeFdUx39+XdkK2sU0f5v
-w0XXA5hiVuDPFxj6xxY19mh+4dON2IihpiOaIxauikeraPwXKQ0=
-=C46x
+iQIzBAEBCgAdFiEE137Q1h3M4uatKza57p9wggf1+sYFAms0UcMACgkQ7p9wggf1
++sbBNw//S9KCn1U21l6bH8KZitEZqdwK6jjYmgIxoLm68OMkjR6xymOUcUNxcGiH
+gTh2AmJjrnLghR5ylDwLx68Fxzpl2LEhdl4h6qQbhBVKgVulHgMykMkjr+39BQ3y
+TaqNWzSNwHz6rNCKZ9vHnSVfmO0fh3RQowm9msCMr8drfatnSNQv0TF8cYbDzmVE
+42mngIjZC7dQJczJrbDN7UWi1ihYJ/xvTRfGPIxy74bFsSdDLWipcWDVULptv4aJ
+KUPofsoJpbJcIeTyqYfi5OMsOMoQ/EvoCRQna5XTwoatAaFtb63x5VMi2p5yKzNT
+p4ck6Us9mSSShU6Fvy+cp1CUso0ytQnwZ6xQqVOZd16ho62ra1TBQzby/1uhjD7+
+UAVUwr8bjp8GEwnVIB2YFTCsZAkcTmxF/Tx2NHxPWQABuHz9pZfkjm+VXFx0lPLa
+x+O1KHI8sOBXynf5o6hxhlCbB5Aaov6ACVbOPez9cTEtKEplduGZHx4Hh4YxUAWe
+RcYCd/ymwzTYkwgMurvTE62RL6X+vbXJFjdhz68WpdDVEQX79foZawwq37c/hv/g
+Kyf4xklEUYNzjlPI5BwXV7w/eLePWFT0o3yLGDyyofkbJh6IVbN5K1FOfmcuhe3N
+5YjWKj9qCohOntVy3VcCc0zeNaNtUgGVvwOk0RZ1KlhuXEkl3o4=
+=2z+q
 -----END PGP SIGNATURE-----
